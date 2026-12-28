@@ -1,41 +1,135 @@
-doc "Awesome Name" {
+doc "Awesome Django" {
   badges [
     custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1113476950.svg)](https://doi.org/10.5281/zenodo.19673282) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of Django packages, tools, libraries, guides, tutorials, boilerplates, and ecosystem resources — covering web development, APIs, admin customization, security, testing, deployment, DevOps, and modern Django practices.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [Django Project](https://www.djangoproject.com/) – Official site.
+    | - [Django Documentation](https://docs.djangoproject.com/) – Comprehensive official docs.
+    | - [Django GitHub](https://github.com/django/django)
+    | - [Django Packages](https://djangopackages.org/) – Directory of Django extensions.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Starter Templates & Boilerplates" {
+    | - [Cookiecutter Django](https://github.com/cookiecutter/cookiecutter-django) – Full-featured production-ready Django project template.
+    | - [Django Starter Template](https://github.com/wsvincent/django-starter-template)
+    | - [Django REST Boilerplate](https://github.com/encode/django-rest-framework) – DRF-based starter setups.
+  }
+
+  section "Admin Enhancements" {
+    | - [django-grappelli](https://github.com/sehmaschine/django-grappelli) – A modern UI for Django Admin.
+    | - [django-jet](https://github.com/geex-arts/django-jet) – Admin dashboard interface.
+    | - [django-admin-interface](https://github.com/fabiocaccamo/django-admin-interface) – Customizable admin theme.
+    | - [django-import-export](https://github.com/django-import-export/django-import-export) – CSV/Excel import & export for admin.
+  }
+
+  section "Authentication & Authorization" {
+    | - [django-allauth](https://github.com/pennersr/django-allauth) – Authentication with social login.
+    | - [django-rest-auth](https://github.com/iMerica/dj-rest-auth) – Authentication for DRF.
+    | - [django-guardian](https://github.com/django-guardian/django-guardian) – Per-object permissions.
+    | - [django-axes](https://github.com/jazzband/django-axes) – Brute-force protection.
+  }
+
+  section "APIs & REST" {
+    | - [Django REST Framework (DRF)](https://github.com/encode/django-rest-framework) – Most popular toolkit for building APIs.
+    | - [DRF SimpleJWT](https://github.com/jazzband/djangorestframework-simplejwt) – JWT authentication for DRF.
+    | - [DRF Spectacular](https://github.com/tfranzel/drf-spectacular) – OpenAPI 3 schema generator.
+    | - [DRF CamelCase](https://github.com/vbabiy/djangorestframework-camel-case) – CamelCase formatting for APIs.
+  }
+
+  section "GraphQL" {
+    | - [Graphene-Django](https://github.com/graphql-python/graphene-django) – GraphQL integration for Django.
+    | - [Strawberry](https://github.com/strawberry-graphql/strawberry) – Pythonic GraphQL library with Django support.
+    | - [Ariadne](https://github.com/mirumee/ariadne) – Schema-first GraphQL implementation for Django.
+  }
+
+  section "Databases & ORM" {
+    | - [Django ORM](https://docs.djangoproject.com/en/stable/topics/db/models/) – Built-in ORM.
+    | - [Django Extensions](https://github.com/django-extensions/django-extensions) – Additional management commands & utilities.
+    | - [django-filter](https://github.com/carltongibson/django-filter) – Advanced filtering for querysets.
+    | - [django-redis](https://github.com/jazzband/django-redis) – Redis cache & session backend.
+  }
+
+  section "Caching & Performance" {
+    | - [django-cachalot](https://github.com/noripyt/django-cachalot) – Cache ORM queries automatically.
+    | - [django-debug-toolbar](https://github.com/jazzband/django-debug-toolbar) – Performance debugging panel.
+    | - [django-silk](https://github.com/jazzband/django-silk) – Profiling & performance analysis.
+  }
+
+  section "Security" {
+    | - [django-secure](https://github.com/django/django/tree/main/django/middleware/security.py) – Built-in security middleware.
+    | - [django-axes](https://github.com/jazzband/django-axes) – Login attempt monitoring.
+    | - [django-two-factor-auth](https://github.com/Bouke/django-two-factor-auth) – 2FA for Django apps.
+    | - [django-csp](https://github.com/mozilla/django-csp) – Content Security Policy middleware.
+  }
+
+  section "Testing" {
+    | - [pytest-django](https://github.com/pytest-dev/pytest-django) – Use pytest with Django.
+    | - [factory_boy](https://github.com/FactoryBoy/factory_boy) – Fixtures replacement using factories.
+    | - [model-bakery](https://github.com/model-bakers/model_bakery) – Quick model instances for tests.
+    | - [tox](https://github.com/tox-dev/tox) – Test automation framework.
+  }
+
+  section "Async & Real-Time" {
+    | - [Django Channels](https://github.com/django/channels) – WebSockets & async support.
+    | - [Daphne](https://github.com/django/daphne) – ASGI server for Django.
+    | - [Starlette + Django Hybrid Setups](https://www.starlette.io/) – Combining async frameworks with Django.
+  }
+
+  section "Deployment & DevOps" {
+    | - **Hosting**
+    |   - [Heroku](https://devcenter.heroku.com/categories/django-support)
+    |   - [Railway](https://railway.app/)
+    |   - [Render](https://render.com/)
+    |   - [DigitalOcean App Platform](https://www.digitalocean.com/products/app-platform/)
+    |
+    | - **Server Environments**
+    |   - [Gunicorn](https://github.com/benoitc/gunicorn) – WSGI HTTP server.
+    |   - [uWSGI](https://github.com/unbit/uwsgi) – Application server for Django.
+    |   - [Nginx](https://www.nginx.com/) – Reverse proxy & static file serving.
+    |
+    | - **Containers & CI/CD**
+    |   - [Docker Django Example](https://docs.docker.com/samples/django/)
+    |   - [GitHub Actions for Django](https://github.com/marketplace/actions/django-ci)
+    |   - [Poetry + Django Setups](https://python-poetry.org/)
+  }
+
+  section "Developer Tools" {
+    | - [django-debug-toolbar](https://github.com/jazzband/django-debug-toolbar)
+    | - [django-extensions](https://github.com/django-extensions/django-extensions)
+    | - [Black](https://github.com/psf/black) – Code formatter for Python.
+    | - [Pylint](https://pylint.pycqa.org/)
+    | - [mypy](https://github.com/python/mypy) – Static typing for Python + Django.
+  }
+
+  section "Learning Resources" {
+    | - [Django Documentation](https://docs.djangoproject.com/)
+    | - [Django Girls Tutorial](https://tutorial.djangogirls.org/)
+    | - [RealPython Django Tutorials](https://realpython.com/tutorials/django/)
+    | - [Try Django (YouTube)](https://www.youtube.com/results?search_query=try+django)
+    | - [Mozilla Django Tutorial](https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django)
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Python](https://github.com/awelist/awesome-python)
+    | - [Awesome Web Development](https://github.com/awelist/awesome-web-development)
+    | - [Awesome APIs](https://github.com/awelist/awesome-apis)
+    | - [Awesome Backend Development](https://github.com/awelist/awesome-backend)
   }
 
   section "Contribute" {
@@ -46,16 +140,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
